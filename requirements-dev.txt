@@ -1,4 +1,4 @@
-asteval>=0.9.16
+asteval>=1.0.6
 codecov
 corner
 coverage
