@@ -1,4 +1,4 @@
-asteval>=0.9.16
+asteval>=1.0.6
 numpy>=1.16
 scipy>=1.2
 uncertainties>=3.0.1
